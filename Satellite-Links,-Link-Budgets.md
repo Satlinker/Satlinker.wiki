@@ -13,4 +13,4 @@ Earth Station Calculation
 ![](https://user-images.githubusercontent.com/16598985/153573880-8f04c242-8d84-4aa4-8a0a-e6876c08630d.png)
 
 Link-budget Calculator
-https://user-images.githubusercontent.com/16598985/153573906-85718c7d-6601-4623-9d14-4b0c849bcf4d.png
+![](https://user-images.githubusercontent.com/16598985/153573906-85718c7d-6601-4623-9d14-4b0c849bcf4d.png)
