@@ -1,0 +1,1 @@
+SNG, Satellite, Satellite Transmission, Link-Budget, Link-Budget Calculation, Link-Budget 
