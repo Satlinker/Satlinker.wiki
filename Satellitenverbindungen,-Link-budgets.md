@@ -4,3 +4,13 @@ Satlinker ist für Techniker geschrieben, also sollten Grundlagen in Hochfrequen
 
 ## Satlinker vs Satmaster
 Satlinker ist ein Freeware, Opensource Link-Budget Rechner. Du kannst die gesamte Link-budget Berechnung nachvollziehen und sogar die Formeln modifizieren wenn du willst. Satmaster ist ein kommerzielles Programm der Firma Arrowe, welches Satelliten- und Standortdatenbanken enthält. Für beide Programme braucht es ein Grundverständnis der Übertragungsstrecke. du benötigst Daten von Satelliten und Bodenstationen, die nicht leicht zu erhalten sind. Ohne Wissen können hier keine realistischen Leistungsbilanzen herauskommen! Es ist also nicht genug, ein gutes Programm zu haben! Bitte werfe ein Blick auf die Anleitung und die Beschreibung von Bodenstationen und Übertragungsstrecke um eine Vorstellung von den Schwierigkeiten zu bekommen. Wenn du technische Probleme hast oder nach nach einer SNG-Schulung suchst, kontaktiere mich.
+
+Screenshots Satlinker
+Winkelberechnung (Pointing)
+![grafik](https://user-images.githubusercontent.com/16598985/153573802-325425d1-7900-43af-b538-f23d9a796f08.png)
+
+Bodenstation
+![grafik](https://user-images.githubusercontent.com/16598985/153573880-8f04c242-8d84-4aa4-8a0a-e6876c08630d.png)
+
+Link-Budget Rechner
+![grafik](https://user-images.githubusercontent.com/16598985/153573906-85718c7d-6601-4623-9d14-4b0c849bcf4d.png)
